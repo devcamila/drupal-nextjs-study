@@ -1,0 +1,35 @@
+cat > .gitignore << 'EOF'
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build outputs do Next.js
+nextjs/.next/
+nextjs/out/
+nextjs/build/
+
+# Drupal files
+drupal/web/sites/*/files/
+drupal/web/sites/*/settings.local.php
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS e Linux
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker-data/
